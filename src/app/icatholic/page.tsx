@@ -61,7 +61,7 @@ export default function ICatholic() {
       <div className="mt-6">
         <Button asChild>
           <Link
-            href="https://icatholic.ozdv.me"
+            href="https://icatholic.app"
             {...trackAttributes("project_link_clicked", {
               project: "iCatholic",
               link: "Web app",
