@@ -1,6 +1,7 @@
 import type { StaticImageData } from "next/image";
 import icatholicIcon from "../../public/projects/icatholic-icon.png";
 import legionScreenshot from "../../public/projects/legion-of-mary.jpg";
+import opengamesIcon from "../../public/projects/opengames-icon.png";
 
 export const SITE_URL = "https://www.ozdv.me";
 
@@ -58,6 +59,24 @@ export const PROJECTS: ProjectT[] = [
         href: "https://play.google.com/store/apps/details?id=com.ozdv.icatholic",
       },
     ],
+  },
+  {
+    name: "OpenGames",
+    tagline: "Free, ad-free classic games in the browser",
+    description:
+      "Sudoku with a daily puzzle and four difficulty levels, with Solitaire, Minesweeper and more on the way. No ads, no accounts, no tracking: progress stays on your device, and it installs to the home screen and plays offline.",
+    highlights: [
+      "Wrote a Sudoku generator that guarantees a single solution and grades each puzzle by the solving techniques it needs.",
+      "Runs entirely on the device with no backend: the daily puzzle is generated from the date, so everyone gets the same one.",
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Zustand", "PWA"],
+    since: "2026",
+    image: {
+      src: opengamesIcon,
+      alt: "OpenGames app icon",
+      fit: "contain",
+    },
+    links: [{ label: "Play", href: "https://opengames.ozdv.me" }],
   },
   {
     name: "Legion of Mary Calgary",
